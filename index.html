@@ -1,0 +1,93 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="PinoyRewards is a planned Android rewards app for users in the Philippines to discover and complete rewarded surveys.">
+  <title>PinoyRewards — Earn Rewards with Surveys</title>
+  <style>
+    :root { color-scheme: dark; --bg:#101014; --panel:#1d1d25; --text:#f7f7fb; --muted:#b8b8c5; --cyan:#25f4ee; --pink:#fe2c55; }
+    * { box-sizing: border-box; }
+    body { margin:0; font-family:Arial,Helvetica,sans-serif; background:var(--bg); color:var(--text); line-height:1.6; }
+    header { padding:22px max(6vw,22px); border-bottom:1px solid #30303a; display:flex; justify-content:space-between; align-items:center; gap:16px; }
+    .brand { font-weight:800; font-size:1.25rem; letter-spacing:.2px; }
+    .brand span { color:var(--cyan); }
+    nav a { color:var(--muted); text-decoration:none; margin-left:18px; font-size:.92rem; }
+    nav a:hover { color:var(--cyan); }
+    main { max-width:980px; margin:auto; padding:64px 22px; }
+    .hero { padding:48px 38px; border:1px solid #343440; border-radius:24px; background:linear-gradient(135deg,#20202a,#15151b); }
+    .eyebrow { color:var(--cyan); text-transform:uppercase; letter-spacing:2px; font-size:.78rem; font-weight:700; }
+    h1 { font-size:clamp(2.2rem,6vw,4rem); line-height:1.08; margin:14px 0; }
+    h1 span { color:var(--pink); }
+    .lead { color:var(--muted); font-size:1.12rem; max-width:680px; }
+    .tag { display:inline-block; border:1px solid #4b4b59; border-radius:999px; padding:6px 12px; margin:8px 8px 0 0; color:#ddd; font-size:.85rem; }
+    section { margin-top:48px; }
+    h2 { font-size:1.55rem; margin-bottom:12px; }
+    .grid { display:grid; grid-template-columns:repeat(auto-fit,minmax(220px,1fr)); gap:16px; }
+    .card { background:var(--panel); border:1px solid #33333e; border-radius:16px; padding:22px; }
+    .card h3 { margin:0 0 8px; color:var(--cyan); }
+    .muted { color:var(--muted); }
+    .notice { border-left:3px solid var(--pink); padding:12px 16px; background:#211820; color:#e8dce1; border-radius:8px; }
+    footer { border-top:1px solid #30303a; padding:28px 22px; text-align:center; color:var(--muted); font-size:.9rem; }
+    footer a { color:var(--cyan); }
+    @media(max-width:600px) { header { align-items:flex-start; flex-direction:column; } nav a { margin:0 14px 0 0; } .hero { padding:32px 22px; } main { padding-top:36px; } }
+  </style>
+</head>
+<body>
+  <header>
+    <div class="brand">Pinoy<span>Rewards</span></div>
+    <nav aria-label="Main navigation">
+      <a href="#about">About</a>
+      <a href="#how">How it works</a>
+      <a href="#privacy">Privacy</a>
+      <a href="#terms">Terms</a>
+    </nav>
+  </header>
+
+  <main>
+    <div class="hero">
+      <div class="eyebrow">A rewards app in development</div>
+      <h1>Discover surveys.<br><span>Earn rewards.</span></h1>
+      <p class="lead">PinoyRewards is a planned Android rewards app for people in the Philippines. Our goal is to make it simple for users to discover available rewarded surveys and receive rewards for eligible, successfully completed activities.</p>
+      <span class="tag">Android app in development</span>
+      <span class="tag">Philippines</span>
+      <span class="tag">Rewarded surveys</span>
+    </div>
+
+    <section id="about">
+      <h2>About PinoyRewards</h2>
+      <p class="muted">PinoyRewards is being developed as a mobile rewards platform. Survey availability and eligibility may vary based on a survey provider's requirements, user profile, location, and campaign availability. A survey does not guarantee a reward unless the provider confirms a valid completion.</p>
+    </section>
+
+    <section id="how">
+      <h2>How it is intended to work</h2>
+      <div class="grid">
+        <div class="card"><h3>1. Browse</h3><p class="muted">Users can view surveys made available through integrated survey partners.</p></div>
+        <div class="card"><h3>2. Participate</h3><p class="muted">Users choose a survey and answer it honestly, subject to the survey provider's rules.</p></div>
+        <div class="card"><h3>3. Get credited</h3><p class="muted">Eligible completions are credited after confirmation from the survey provider and verification by PinoyRewards.</p></div>
+      </div>
+    </section>
+
+    <section id="privacy">
+      <h2>Privacy</h2>
+      <p class="muted">PinoyRewards is still in development. Before launch, this page will be updated with the final privacy policy describing what personal information the app collects, how it is used, how survey partners process information, retention practices, and how users can contact us about privacy requests. Survey providers may present their own privacy notices when users participate in surveys.</p>
+      <p class="notice">We do not claim that the app is currently available or that survey participation or earnings are guaranteed.</p>
+    </section>
+
+    <section id="terms">
+      <h2>Terms of use</h2>
+      <p class="muted">The app and its reward features are not yet publicly launched. When available, users will be required to follow the app rules and each survey provider's terms. Rewards will only be issued for valid completions confirmed by the relevant provider. Fraudulent activity, duplicate accounts, false information, or attempts to manipulate survey results may lead to disqualification or account restrictions. Final terms will be published before public launch.</p>
+    </section>
+
+    <section id="contact">
+      <h2>Contact</h2>
+      <p class="muted">For questions about PinoyRewards, contact: <strong>[ADD YOUR CONTACT EMAIL]</strong></p>
+    </section>
+  </main>
+
+  <footer>
+    <p>© 2026 PinoyRewards. All rights reserved.</p>
+    <p>Independent project in development. Not affiliated with any survey provider unless expressly stated.</p>
+  </footer>
+</body>
+</html>
