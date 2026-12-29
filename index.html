@@ -3,86 +3,168 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="description" content="PinoyRewards is a planned Android rewards app for users in the Philippines to discover and complete rewarded surveys.">
-  <title>PinoyRewards — Earn Rewards with Surveys</title>
+  <meta name="description" content="PinoyRewards is an Android rewards platform in development for users in the Philippines. Explore how surveys and verified rewards are intended to work.">
+  <meta name="theme-color" content="#101827">
+  <title>PinoyRewards | Surveys and Rewards</title>
   <style>
-    :root { color-scheme: dark; --bg:#101014; --panel:#1d1d25; --text:#f7f7fb; --muted:#b8b8c5; --cyan:#25f4ee; --pink:#fe2c55; }
-    * { box-sizing: border-box; }
-    body { margin:0; font-family:Arial,Helvetica,sans-serif; background:var(--bg); color:var(--text); line-height:1.6; }
-    header { padding:22px max(6vw,22px); border-bottom:1px solid #30303a; display:flex; justify-content:space-between; align-items:center; gap:16px; }
-    .brand { font-weight:800; font-size:1.25rem; letter-spacing:.2px; }
-    .brand span { color:var(--cyan); }
-    nav a { color:var(--muted); text-decoration:none; margin-left:18px; font-size:.92rem; }
-    nav a:hover { color:var(--cyan); }
-    main { max-width:980px; margin:auto; padding:64px 22px; }
-    .hero { padding:48px 38px; border:1px solid #343440; border-radius:24px; background:linear-gradient(135deg,#20202a,#15151b); }
-    .eyebrow { color:var(--cyan); text-transform:uppercase; letter-spacing:2px; font-size:.78rem; font-weight:700; }
-    h1 { font-size:clamp(2.2rem,6vw,4rem); line-height:1.08; margin:14px 0; }
-    h1 span { color:var(--pink); }
-    .lead { color:var(--muted); font-size:1.12rem; max-width:680px; }
-    .tag { display:inline-block; border:1px solid #4b4b59; border-radius:999px; padding:6px 12px; margin:8px 8px 0 0; color:#ddd; font-size:.85rem; }
-    section { margin-top:48px; }
-    h2 { font-size:1.55rem; margin-bottom:12px; }
-    .grid { display:grid; grid-template-columns:repeat(auto-fit,minmax(220px,1fr)); gap:16px; }
-    .card { background:var(--panel); border:1px solid #33333e; border-radius:16px; padding:22px; }
-    .card h3 { margin:0 0 8px; color:var(--cyan); }
-    .muted { color:var(--muted); }
-    .notice { border-left:3px solid var(--pink); padding:12px 16px; background:#211820; color:#e8dce1; border-radius:8px; }
-    footer { border-top:1px solid #30303a; padding:28px 22px; text-align:center; color:var(--muted); font-size:.9rem; }
-    footer a, main a { color:var(--cyan); }
-    @media(max-width:600px) { header { align-items:flex-start; flex-direction:column; } nav a { margin:0 14px 0 0; } .hero { padding:32px 22px; } main { padding-top:36px; } }
+    :root{--bg:#0b1220;--panel:#121d30;--panel2:#17243a;--text:#eef4ff;--muted:#aab8cc;--line:#26364e;--mint:#6ee7c2;--blue:#7cb8ff;--max:1120px}
+    *{box-sizing:border-box}html{scroll-behavior:smooth;scroll-padding-top:88px}body{margin:0;background:radial-gradient(900px 500px at 80% -10%,#1c3850 0%,transparent 60%),var(--bg);color:var(--text);font:16px/1.7 system-ui,-apple-system,Segoe UI,Roboto,Arial,sans-serif}
+    a{color:var(--mint);text-decoration:none}a:hover{text-decoration:underline}.wrap{width:min(var(--max),calc(100% - 40px));margin:auto}
+    header{position:sticky;top:0;z-index:5;background:rgba(11,18,32,.92);backdrop-filter:blur(14px);border-bottom:1px solid var(--line)}
+    .nav{min-height:72px;display:flex;align-items:center;justify-content:space-between;gap:24px}.brand{font-size:1.25rem;font-weight:850;letter-spacing:-.04em;color:var(--text)}.brand span{color:var(--mint)}
+    nav{display:flex;gap:22px;flex-wrap:wrap;font-size:.92rem}nav a{color:var(--muted)}nav a:hover{color:var(--text)}
+    .hero{padding:92px 0 70px}.hero-grid{display:grid;grid-template-columns:1.3fr .7fr;gap:42px;align-items:center}.eyebrow{display:inline-flex;align-items:center;gap:9px;border:1px solid #31534f;background:#102b2a;color:var(--mint);padding:6px 12px;border-radius:999px;font-size:.82rem;font-weight:700}
+    h1{font-size:clamp(2.6rem,6vw,4.8rem);line-height:1.05;letter-spacing:-.06em;margin:20px 0}h1 em{font-style:normal;color:var(--mint)}.lead{font-size:1.12rem;color:var(--muted);max-width:650px}
+    .actions{display:flex;gap:12px;flex-wrap:wrap;margin-top:28px}.btn{display:inline-block;padding:12px 18px;border-radius:12px;font-weight:750;border:1px solid var(--line)}.btn.primary{background:var(--mint);color:#082019;border-color:var(--mint)}.btn.secondary{color:var(--text);background:var(--panel)}
+    .hero-card{padding:26px;border:1px solid var(--line);border-radius:24px;background:linear-gradient(145deg,#182a40,#101a2b);box-shadow:0 22px 60px #0004}.hero-card .big{font-size:3rem}.hero-card h2{margin:8px 0}.hero-card p{color:var(--muted);margin-bottom:0}.pills{display:flex;gap:8px;flex-wrap:wrap;margin-top:20px}.pill{font-size:.8rem;padding:5px 10px;border-radius:999px;background:#20324a;color:#d9e7fa}
+    section{padding:66px 0;border-top:1px solid var(--line)}.section-head{max-width:720px;margin-bottom:28px}h2{font-size:clamp(1.8rem,3vw,2.6rem);line-height:1.15;letter-spacing:-.04em;margin:0 0 12px}h3{margin:0 0 8px;font-size:1.12rem}.muted{color:var(--muted)}.grid3{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}.card{padding:22px;border:1px solid var(--line);border-radius:18px;background:var(--panel)}.number{width:38px;height:38px;display:grid;place-items:center;border-radius:12px;background:#173b3b;color:var(--mint);font-weight:850;margin-bottom:16px}.card p{margin:0;color:var(--muted)}
+    .two{display:grid;grid-template-columns:1fr 1fr;gap:18px}.notice{padding:18px 20px;border:1px solid #3b536c;border-left:4px solid var(--blue);background:#12243a;border-radius:12px;color:#d9e7fa}.policy{max-width:900px}.policy h3{margin-top:26px}.policy p,.policy li{color:var(--muted)}.policy ul{padding-left:22px}.policy strong{color:var(--text)}
+    footer{padding:34px 0;border-top:1px solid var(--line);color:var(--muted);font-size:.9rem}.foot{display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap}.foot-links{display:flex;gap:18px;flex-wrap:wrap}
+    @media(max-width:760px){.hero{padding:62px 0 48px}.hero-grid,.grid3,.two{grid-template-columns:1fr}.nav{align-items:flex-start;flex-direction:column;padding:14px 0;gap:8px}nav{gap:14px}.hero-card{max-width:520px}}
   </style>
 </head>
 <body>
-  <header>
-    <div class="brand">Pinoy<span>Rewards</span></div>
+<header>
+  <div class="wrap nav">
+    <a class="brand" href="#home" aria-label="PinoyRewards home">Pinoy<span>Rewards</span></a>
     <nav aria-label="Main navigation">
-      <a href="#about">About</a>
-      <a href="#how">How it works</a>
-      <a href="#privacy">Privacy</a>
-      <a href="#terms">Terms</a>
+      <a href="#about">About</a><a href="#how">How it works</a><a href="#security">Security</a><a href="#privacy">Privacy</a><a href="#terms">Terms</a><a href="#contact">Contact</a>
     </nav>
-  </header>
-  <main>
-    <div class="hero">
-      <div class="eyebrow">A rewards app in development</div>
-      <h1>Discover surveys.<br><span>Earn rewards.</span></h1>
-      <p class="lead">PinoyRewards is a planned Android rewards app for people in the Philippines. Our goal is to make it simple for users to discover available rewarded surveys and receive rewards for eligible, successfully completed activities.</p>
-      <span class="tag">Android app in development</span>
-      <span class="tag">Philippines</span>
-      <span class="tag">Rewarded surveys</span>
-    </div>
-    <section id="about">
-      <h2>About PinoyRewards</h2>
-      <p class="muted">PinoyRewards is being developed as a mobile rewards platform. Survey availability and eligibility may vary based on a survey provider's requirements, user profile, location, and campaign availability. A survey does not guarantee a reward unless the provider confirms a valid completion.</p>
-    </section>
-    <section id="how">
-      <h2>How it is intended to work</h2>
-      <div class="grid">
-        <div class="card"><h3>1. Browse</h3><p class="muted">Users can view surveys made available through integrated survey partners.</p></div>
-        <div class="card"><h3>2. Participate</h3><p class="muted">Users choose a survey and answer it honestly, subject to the survey provider's rules.</p></div>
-        <div class="card"><h3>3. Get credited</h3><p class="muted">Eligible completions are credited after confirmation from the survey provider and verification by PinoyRewards.</p></div>
+  </div>
+</header>
+
+<main id="home">
+  <div class="wrap hero">
+    <div class="hero-grid">
+      <div>
+        <span class="eyebrow">● Android app in development · Philippines</span>
+        <h1>Discover surveys.<br><em>Earn rewards.</em></h1>
+        <p class="lead">PinoyRewards is a rewards platform in development, designed to help people in the Philippines discover eligible surveys and offers and receive rewards for valid, verified completions.</p>
+        <div class="actions"><a class="btn primary" href="#how">How it works</a><a class="btn secondary" href="#privacy">Read our policies</a></div>
       </div>
-    </section>
-    <section id="privacy">
-      <h2>Privacy</h2>
-      <p class="muted">PinoyRewards is currently in development. We may process information needed to operate the app, such as account details, app activity, survey completion status, reward balances, and withdrawal requests. Survey providers may independently collect information directly from participants under their own privacy notices and policies.</p>
-      <p class="muted">Before public launch, PinoyRewards will publish a complete privacy policy explaining the specific information collected, purposes and legal bases for processing, sharing with service providers and survey partners, retention periods, security measures, user rights, and how to submit privacy requests. We will update this notice as the app's features and data practices are finalized.</p>
-      <p class="muted">For privacy questions, contact <a href="mailto:akosijl07@gmail.com">akosijl07@gmail.com</a>.</p>
-      <p class="notice">The app is not yet publicly available. Survey participation and rewards are not guaranteed.</p>
-    </section>
-    <section id="terms">
-      <h2>Terms of use</h2>
-      <p class="muted">The app and its reward features are not yet publicly launched. When available, users will be required to follow the app rules and each survey provider's terms. Rewards will only be issued for valid completions confirmed by the relevant provider. Fraudulent activity, duplicate accounts, false information, or attempts to manipulate survey results may lead to disqualification or account restrictions. Final terms will be published before public launch.</p>
-    </section>
-    <section id="contact">
-      <h2>Contact</h2>
-      <p class="muted">For questions about PinoyRewards, contact: <a href="mailto:akosijl07@gmail.com">akosijl07@gmail.com</a></p>
-    </section>
-  </main>
-  <footer>
-    <p>© 2026 PinoyRewards. All rights reserved.</p>
-    <p>Independent project in development. Not affiliated with any survey provider unless expressly stated.</p>
-  </footer>
+      <aside class="hero-card">
+        <div class="big" aria-hidden="true">₱</div>
+        <h2>Rewards based on verified activity</h2>
+        <p>Survey and offer availability depends on provider campaigns, location, profile eligibility, and each provider’s requirements. Completing an activity does not guarantee a reward.</p>
+        <div class="pills"><span class="pill">Android platform</span><span class="pill">Survey partners</span><span class="pill">Verified credits</span></div>
+      </aside>
+    </div>
+  </div>
+
+  <section id="about">
+    <div class="wrap">
+      <div class="section-head"><h2>About PinoyRewards</h2><p class="muted">PinoyRewards is an independent Android rewards project being developed for users in the Philippines. The platform is intended to provide access to surveys and other partner offers in one place.</p></div>
+      <div class="notice"><strong>Development status:</strong> PinoyRewards is not yet publicly launched. Features, provider availability, and reward processes may change during development. This website is provided to explain the project and its planned operation.</div>
+    </div>
+  </section>
+
+  <section id="how">
+    <div class="wrap">
+      <div class="section-head"><h2>How it works</h2><p class="muted">The intended user journey is straightforward. Actual offers and eligibility are controlled by the relevant survey or offer provider.</p></div>
+      <div class="grid3">
+        <article class="card"><div class="number">1</div><h3>Browse available offers</h3><p>Users can view surveys or offers made available through integrated third-party partners.</p></article>
+        <article class="card"><div class="number">2</div><h3>Complete the activity</h3><p>Users follow the provider’s instructions and provide honest, accurate answers. Some users may not qualify for every survey.</p></article>
+        <article class="card"><div class="number">3</div><h3>Wait for verification</h3><p>Eligible activity is considered for a reward only after the provider reports a valid completion and PinoyRewards processes the confirmation.</p></article>
+      </div>
+    </div>
+  </section>
+
+  <section id="security">
+    <div class="wrap">
+      <div class="section-head"><h2>Security and fair participation</h2><p class="muted">We aim to protect the integrity of partner campaigns and the rewards system through server-side processing and review of suspicious activity.</p></div>
+      <div class="two">
+        <article class="card"><h3>Reward verification</h3><p>Reward credits are intended to be processed from provider completion notifications and checked by the PinoyRewards backend. A survey screen or user-submitted claim alone is not proof of completion.</p></article>
+        <article class="card"><h3>Fraud prevention</h3><p>Duplicate, invalid, manipulated, or suspicious activity may be rejected or reviewed. We may restrict accounts where there is reasonable evidence of abuse or a breach of provider rules.</p></article>
+        <article class="card"><h3>Account protection</h3><p>Account and reward information is handled through the app’s backend services. Users should keep their login credentials private and notify us if they suspect unauthorized access.</p></article>
+        <article class="card"><h3>Provider requirements</h3><p>Users must follow each partner’s eligibility rules, survey instructions, and terms. Attempts to misrepresent identity, location, or answers are not allowed.</p></article>
+      </div>
+      <p class="muted" style="margin-top:18px;font-size:.9rem">Security controls are being developed and refined alongside the application. No online service can guarantee absolute security or that every fraudulent attempt will be detected.</p>
+    </div>
+  </section>
+
+  <section id="privacy">
+    <div class="wrap policy">
+      <div class="section-head"><h2>Privacy Policy</h2><p class="muted">Last updated: December 29, 2026</p></div>
+      <p>This Privacy Policy explains how PinoyRewards (“we,” “our,” or “us”) may collect, use, store, and share information when people visit this website or use the PinoyRewards Android application. PinoyRewards is currently in development. We will update this policy if the application’s features or data practices materially change.</p>
+      <h3>1. Information we may collect</h3>
+      <p>Depending on the features used, information may include:</p>
+      <ul>
+        <li><strong>Account information:</strong> email address, account identifiers, and authentication-related information needed to create and maintain an account.</li>
+        <li><strong>App and device information:</strong> basic technical information, app activity, diagnostic information, and security logs needed to operate and protect the service.</li>
+        <li><strong>Rewards and transactions:</strong> offer or survey completion status, provider transaction references, reward credits, wallet activity, and withdrawal requests.</li>
+        <li><strong>Support communications:</strong> information a user chooses to provide when contacting us.</li>
+        <li><strong>Website technical data:</strong> limited information that may be processed by the website hosting provider to deliver and secure the site.</li>
+      </ul>
+      <h3>2. How we use information</h3>
+      <ul>
+        <li>To create and manage user accounts and provide app functions.</li>
+        <li>To display available surveys or offers and verify reported completions.</li>
+        <li>To calculate, record, and review rewards, wallet activity, and withdrawal requests.</li>
+        <li>To detect abuse, investigate suspicious activity, enforce platform rules, and protect users and partners.</li>
+        <li>To respond to support requests, maintain the service, and meet applicable legal obligations.</li>
+      </ul>
+      <h3>3. Survey and offer partners</h3>
+      <p>When a user opens or participates in a third-party survey or offer, that provider may collect information directly from the user, such as survey answers, eligibility information, or technical data, under the provider’s own privacy policy and terms. PinoyRewards may receive limited completion and transaction information needed to determine whether a reward can be credited. The provider’s own privacy notice governs its independent processing.</p>
+      <h3>4. Service providers and storage</h3>
+      <p>PinoyRewards uses third-party infrastructure and service providers to develop and operate the platform, including Supabase for backend, database, and authentication-related services. Information may be processed by these providers only as needed to provide their services to us, subject to their applicable terms and privacy documentation. We do not sell personal information.</p>
+      <h3>5. Retention and security</h3>
+      <p>We retain information for as long as reasonably necessary for account operation, reward and transaction records, security reviews, support, and legal or dispute-resolution purposes. Retention periods will depend on the type of information and the operational or legal need. We use or plan to use reasonable technical and organizational safeguards, including access controls and server-side processing. However, no method of electronic storage or transmission is completely secure.</p>
+      <h3>6. Your choices and privacy requests</h3>
+      <p>You may contact us to request access to, correction of, or deletion of personal information, or to raise a privacy concern. We may need to verify your identity before acting on a request and may retain certain records where required or permitted by law.</p>
+      <h3>7. Children’s privacy</h3>
+      <p>PinoyRewards is not intended for children under 18. We do not knowingly seek to collect personal information from children under 18. If you believe a child has provided personal information, contact us so we can review the matter.</p>
+      <h3>8. Changes to this policy</h3>
+      <p>We may revise this Privacy Policy as the service develops. The latest version will be posted on this page with an updated revision date.</p>
+      <h3>9. Contact</h3>
+      <p>For privacy questions or requests, email <a href="mailto:akosijl07@gmail.com">akosijl07@gmail.com</a>.</p>
+    </div>
+  </section>
+
+  <section id="terms">
+    <div class="wrap policy">
+      <div class="section-head"><h2>Terms and Conditions</h2><p class="muted">Last updated: December 29, 2026</p></div>
+      <p>These Terms and Conditions (“Terms”) apply to the PinoyRewards website and, when released, the PinoyRewards Android application. By using the service, you agree to these Terms. If you do not agree, do not use the service. PinoyRewards is currently in development and may change before public launch.</p>
+      <h3>1. About the service</h3>
+      <p>PinoyRewards is an independent rewards platform being developed for users in the Philippines. It is intended to provide access to surveys and third-party offers. We do not create or control third-party surveys, their eligibility criteria, or their availability.</p>
+      <h3>2. Eligibility and accounts</h3>
+      <p>The service is intended for individuals aged 18 or older. Users must provide accurate information, maintain the confidentiality of their login credentials, and use only accounts they are authorized to access. We may request information reasonably needed to verify an account or investigate suspected abuse.</p>
+      <h3>3. Surveys, offers, and rewards</h3>
+      <ul>
+        <li>Survey and offer availability may vary by location, profile, device, provider rules, and campaign availability.</li>
+        <li>Participation does not guarantee qualification, completion, or payment.</li>
+        <li>A reward is not earned merely by opening an offer, clicking a link, or reporting completion in the app.</li>
+        <li>Rewards are subject to provider confirmation and PinoyRewards verification. Invalid, reversed, duplicated, or unconfirmed completions may not be credited or may be reversed where appropriate.</li>
+        <li>Reward values, processing times, and withdrawal requirements may be shown in the app and may vary by activity or applicable rules.</li>
+      </ul>
+      <h3>4. Prohibited conduct</h3>
+      <p>Users must not create or operate duplicate or deceptive accounts, use false information, impersonate another person, manipulate survey answers, use bots or automated traffic, interfere with tracking, exploit technical errors, or otherwise violate a provider’s rules. Suspected violations may result in rejected rewards, temporary restrictions, account suspension, or termination, subject to review.</p>
+      <h3>5. Wallet and withdrawals</h3>
+      <p>Wallet balances and transaction records are maintained for platform purposes. A displayed balance is not a guarantee that a withdrawal is immediately available. Withdrawal requests are subject to eligibility requirements, verification, available payment methods, and review for suspicious or invalid activity. Any applicable minimums, limits, or processing information will be disclosed in the app before a user submits a request.</p>
+      <h3>6. Third-party services</h3>
+      <p>Third-party survey and offer providers operate under their own terms and privacy policies. PinoyRewards is not responsible for the content, availability, eligibility decisions, or independent data practices of those providers. Users must review and follow the relevant provider’s requirements.</p>
+      <h3>7. Service availability and changes</h3>
+      <p>We may modify, suspend, or discontinue features, offers, or parts of the service for maintenance, security, provider changes, or operational reasons. We do not guarantee uninterrupted availability or a particular volume of surveys or rewards.</p>
+      <h3>8. Limitation of liability</h3>
+      <p>To the extent permitted by applicable law, PinoyRewards is provided on an “as available” basis during development. We are not liable for losses caused by third-party provider decisions, unavailable campaigns, network interruptions, or events outside our reasonable control. Nothing in these Terms excludes liability that cannot legally be excluded.</p>
+      <h3>9. Changes to these Terms</h3>
+      <p>We may update these Terms as the application develops. Continued use after updated Terms are posted constitutes acceptance of the revised Terms, to the extent permitted by law.</p>
+      <h3>10. Contact</h3>
+      <p>For questions about these Terms, email <a href="mailto:akosijl07@gmail.com">akosijl07@gmail.com</a>.</p>
+    </div>
+  </section>
+
+  <section id="contact">
+    <div class="wrap">
+      <div class="section-head"><h2>Contact PinoyRewards</h2><p class="muted">Questions about the project, privacy, or the planned rewards platform? Contact us by email.</p></div>
+      <div class="card"><h3>Project and support inquiries</h3><p><a href="mailto:akosijl07@gmail.com">akosijl07@gmail.com</a></p></div>
+    </div>
+  </section>
+</main>
+<footer>
+  <div class="wrap foot">
+    <div>© 2026 PinoyRewards. All rights reserved.<br>Independent project in development. Not affiliated with any survey provider unless expressly stated.</div>
+    <div class="foot-links"><a href="#privacy">Privacy Policy</a><a href="#terms">Terms and Conditions</a><a href="mailto:akosijl07@gmail.com">Contact</a></div>
+  </div>
+</footer>
 </body>
 </html>
