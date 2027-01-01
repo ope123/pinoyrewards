@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 760" role="img" aria-labelledby="title desc">
+<title id="title">PinoyRewards logo</title><desc id="desc">A bold white letter P with cyan and pink motion accents, a gold star coin, and the PinoyRewards wordmark.</desc>
+<defs>
+ <linearGradient id="cyan" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#00f5ff"/><stop offset="1" stop-color="#00b9d2"/></linearGradient>
+ <linearGradient id="pink" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#ff0751"/><stop offset="1" stop-color="#c90042"/></linearGradient>
+ <linearGradient id="gold" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#fff04a"/><stop offset=".48" stop-color="#ffb900"/><stop offset="1" stop-color="#ff6b00"/></linearGradient>
+ <filter id="glow" x="-40%" y="-40%" width="180%" height="180%"><feGaussianBlur stdDeviation="13" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+ <filter id="shadow" x="-30%" y="-30%" width="160%" height="160%"><feGaussianBlur in="SourceAlpha" stdDeviation="9"/><feOffset dy="8"/><feComponentTransfer><feFuncA type="linear" slope=".8"/></feComponentTransfer><feMerge><feMergeNode/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+</defs>
+<rect width="1200" height="760" rx="40" fill="#050609"/>
+<g filter="url(#glow)" opacity=".32"><ellipse cx="600" cy="370" rx="420" ry="230" fill="#00d9e9"/><ellipse cx="680" cy="430" rx="330" ry="180" fill="#ff0751"/></g>
+<g filter="url(#shadow)">
+ <path d="M250 360 C305 190 360 105 520 92 C700 75 822 86 892 151 C974 227 916 329 816 385 C743 426 657 443 563 457 L520 552 C493 618 430 640 348 614" fill="none" stroke="#050609" stroke-width="86" stroke-linecap="round" stroke-linejoin="round"/>
+ <path d="M250 360 C305 190 360 105 520 92 C700 75 822 86 892 151" fill="none" stroke="url(#cyan)" stroke-width="26" stroke-linecap="round"/>
+ <path d="M892 151 C974 227 916 329 816 385 C743 426 657 443 563 457 L520 552 C493 618 430 640 348 614" fill="none" stroke="url(#pink)" stroke-width="28" stroke-linecap="round"/>
+ <path d="M345 520 L426 262 Q438 223 479 216 L688 187 Q759 178 776 231 Q790 277 744 307 Q721 321 681 326 L525 346 L487 476 Q476 520 432 533 Q383 548 345 520Z" fill="#fff" stroke="#050609" stroke-width="30" stroke-linejoin="round"/>
+ <path d="M475 360 L688 334" stroke="#dce8ff" stroke-width="10" opacity=".7"/>
+</g>
+<g filter="url(#glow)">
+ <circle cx="825" cy="438" r="112" fill="#050609" opacity=".8"/>
+ <circle cx="825" cy="426" r="100" fill="url(#gold)" stroke="#ffdb22" stroke-width="13"/>
+ <circle cx="825" cy="426" r="80" fill="#ff8b00" stroke="#fff07a" stroke-width="5"/>
+ <path d="M825 365 L844 405 L888 411 L856 442 L864 486 L825 465 L786 486 L794 442 L762 411 L806 405Z" fill="#fff24d" stroke="#fff" stroke-width="5" stroke-linejoin="round"/>
+</g>
+<g filter="url(#shadow)" font-family="Arial,Helvetica,sans-serif" font-style="italic" font-weight="900" text-anchor="middle">
+ <text x="590" y="675" font-size="112" letter-spacing="-7"><tspan fill="#fff">Pinoy</tspan><tspan fill="#ff0751">Rewards</tspan></text>
+</g>
+<path d="M170 705 Q430 655 610 680 Q830 650 1028 690" fill="none" stroke="url(#cyan)" stroke-width="12" stroke-linecap="round"/>
+<path d="M640 680 Q845 655 1028 690" fill="none" stroke="url(#pink)" stroke-width="12" stroke-linecap="round"/>
+</svg>
