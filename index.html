@@ -13,7 +13,7 @@
     *{box-sizing:border-box}html{scroll-behavior:smooth;scroll-padding-top:88px}body{margin:0;background:radial-gradient(900px 500px at 80% -10%,#1c3850 0%,transparent 60%),var(--bg);color:var(--text);font:16px/1.7 system-ui,-apple-system,Segoe UI,Roboto,Arial,sans-serif}
     a{color:var(--mint);text-decoration:none}a:hover{text-decoration:underline}.wrap{width:min(var(--max),calc(100% - 40px));margin:auto}
     header{position:sticky;top:0;z-index:5;background:rgba(11,18,32,.92);backdrop-filter:blur(14px);border-bottom:1px solid var(--line)}
-    .nav{min-height:82px;display:flex;align-items:center;justify-content:space-between;gap:24px}.brand{display:flex;align-items:center;flex:0 0 auto}.brand img{display:block;width:190px;height:auto;max-height:70px;object-fit:contain}.hero-logo{display:block;width:min(100%,440px);height:auto;margin:0 0 20px;border-radius:18px;filter:drop-shadow(0 0 18px #00dce633)}
+    .nav{min-height:82px;display:flex;align-items:center;justify-content:space-between;gap:24px}.brand{display:flex;align-items:center;flex:0 0 auto;color:#fff;font-size:1.55rem;font-weight:900;letter-spacing:-.055em;text-decoration:none;white-space:nowrap}.brand:hover{color:#fff;text-decoration:none}.hero-logo{display:block;width:min(100%,440px);height:auto;margin:0 0 20px;border-radius:18px;filter:drop-shadow(0 0 18px #00dce633)}
     nav{display:flex;gap:22px;flex-wrap:wrap;font-size:.92rem}nav a{color:var(--muted)}nav a:hover{color:var(--text)}
     .hero{padding:92px 0 70px}.hero-grid{display:grid;grid-template-columns:1.3fr .7fr;gap:42px;align-items:center}.eyebrow{display:inline-flex;align-items:center;gap:9px;border:1px solid #31534f;background:#102b2a;color:var(--mint);padding:6px 12px;border-radius:999px;font-size:.82rem;font-weight:700}
     h1{font-size:clamp(2.6rem,6vw,4.8rem);line-height:1.05;letter-spacing:-.06em;margin:20px 0}h1 em{font-style:normal;color:var(--mint)}.lead{font-size:1.12rem;color:var(--muted);max-width:650px}
@@ -22,13 +22,13 @@
     section{padding:66px 0;border-top:1px solid var(--line)}.section-head{max-width:720px;margin-bottom:28px}h2{font-size:clamp(1.8rem,3vw,2.6rem);line-height:1.15;letter-spacing:-.04em;margin:0 0 12px}h3{margin:0 0 8px;font-size:1.12rem}.muted{color:var(--muted)}.grid3{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}.card{padding:22px;border:1px solid var(--line);border-radius:18px;background:var(--panel)}.number{width:38px;height:38px;display:grid;place-items:center;border-radius:12px;background:#173b3b;color:var(--mint);font-weight:850;margin-bottom:16px}.card p{margin:0;color:var(--muted)}
     .two{display:grid;grid-template-columns:1fr 1fr;gap:18px}.notice{padding:18px 20px;border:1px solid #3b536c;border-left:4px solid var(--blue);background:#12243a;border-radius:12px;color:#d9e7fa}.policy{max-width:900px}.policy h3{margin-top:26px}.policy p,.policy li{color:var(--muted)}.policy ul{padding-left:22px}.policy strong{color:var(--text)}
     footer{padding:34px 0;border-top:1px solid var(--line);color:var(--muted);font-size:.9rem}.foot{display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap}.foot-links{display:flex;gap:18px;flex-wrap:wrap}
-    @media(max-width:760px){.hero{padding:62px 0 48px}.hero-grid,.grid3,.two{grid-template-columns:1fr}.nav{align-items:flex-start;flex-direction:column;padding:10px 0;gap:8px}.brand img{width:160px;max-height:58px}nav{gap:14px}.hero-logo{width:min(100%,360px)}.hero-card{max-width:520px}}
+    @media(max-width:760px){.hero{padding:62px 0 48px}.hero-grid,.grid3,.two{grid-template-columns:1fr}.nav{align-items:flex-start;flex-direction:column;padding:10px 0;gap:8px}.brand{font-size:1.4rem}nav{gap:14px}.hero-logo{width:min(100%,360px)}.hero-card{max-width:520px}}
   </style>
 </head>
 <body>
 <header>
   <div class="wrap nav">
-    <a class="brand" href="#home" aria-label="PinoyRewards home"><img src="assets/pinoyrewards-logo.svg" alt="PinoyRewards logo"></a>
+    <a class="brand" href="#home" aria-label="PinoyRewards home">PinoyRewards</a>
     <nav aria-label="Main navigation">
       <a href="#download">Download</a><a href="#about">About</a><a href="#how">How it works</a><a href="#security">Security</a><a href="#privacy">Privacy</a><a href="#terms">Terms</a><a href="#contact">Contact</a>
     </nav>
